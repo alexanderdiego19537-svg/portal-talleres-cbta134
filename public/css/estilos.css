@@ -1,0 +1,701 @@
+/* ==========================================================================
+   PORTAL DE TALLERES CBTA #134 - DÍA DE MUERTOS
+   Diseño Escolar Institucional Oficial · Fichas de Expediente Académico
+   ========================================================================== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #11081a;
+  color: #f3e8ff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.container {
+  width: 100%;
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* ==========================================================================
+   1. CABECERA INSTITUCIONAL OFICIAL (MASTHEAD 3 NIVELES)
+   ========================================================================== */
+.masthead-institucional {
+  background-color: #180929;
+  border-bottom: 2px solid #581c87;
+}
+
+/* Cintillo superior gubernamental */
+.cintillo-superior {
+  background-color: #0b0312;
+  border-bottom: 1px solid #230d36;
+  padding: 6px 0;
+  font-size: 11px;
+  color: #c084fc;
+}
+
+.cintillo-contenido {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Bloque central de identificación escolar */
+.banner-centro {
+  padding: 18px 0;
+  border-bottom: 1px solid #2d1045;
+}
+
+.banner-centro-flex {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.insignia-escuela {
+  background: linear-gradient(135deg, #4c1d95 0%, #2e1065 100%);
+  border: 2px solid #f59e0b;
+  border-radius: 6px;
+  padding: 6px 14px;
+  text-align: center;
+  min-width: 75px;
+}
+
+.insignia-cbta {
+  display: block;
+  font-size: 16px;
+  font-weight: 900;
+  color: #ffffff;
+  letter-spacing: 0.05em;
+}
+
+.insignia-numero {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  color: #f59e0b;
+}
+
+.banner-textos {
+  flex: 1;
+}
+
+.titulo-portal {
+  font-size: 21px;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 0.02em;
+  margin-bottom: 3px;
+}
+
+.subtitulo-portal {
+  font-size: 12px;
+  color: #d8b4fe;
+}
+
+/* Barra de pestañas centradas */
+.barra-navegacion-tabs {
+  background-color: #140722;
+  padding: 6px 0;
+}
+
+.nav-tabs-flex {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.nav-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  font-size: 13px;
+  font-weight: bold;
+  color: #e9d5ff;
+  text-decoration: none;
+  background-color: #220c38;
+  border: 1px solid #3b1559;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.nav-tab:hover {
+  background-color: #3b1559;
+  color: #ffffff;
+  border-color: #6b21a8;
+}
+
+.nav-tab.activa {
+  background-color: #6b21a8;
+  color: #ffffff;
+  border-color: #f59e0b;
+}
+
+.nav-tab-icono {
+  font-size: 13px;
+}
+
+/* ==========================================================================
+   2. BANNER DE BIENVENIDA Y BUSCADOR SENCILLO (ENCABEZADO)
+   ========================================================================== */
+.seccion-encabezado-simple {
+  background-color: #160826;
+  border-bottom: 1px solid #2a0f40;
+  padding: 22px 0;
+}
+
+.banner-bienvenida {
+  background-color: #1e0d30;
+  border: 1px solid #3b1559;
+  border-radius: 6px;
+  padding: 18px 22px;
+}
+
+.etiqueta-cultura-simple {
+  font-size: 11px;
+  color: #f59e0b;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.titulo-bienvenida {
+  font-size: 19px;
+  color: #ffffff;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.desc-bienvenida {
+  font-size: 13px;
+  color: #d8b4fe;
+  margin-bottom: 14px;
+}
+
+.form-busqueda-simple {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.input-buscar-simple {
+  flex: 1;
+  min-width: 200px;
+  max-width: 450px;
+  padding: 7px 12px;
+  background-color: #12071f;
+  border: 1px solid #4c1d95;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 13px;
+  outline: none;
+}
+
+.input-buscar-simple:focus {
+  border-color: #f59e0b;
+}
+
+.btn-buscar-simple {
+  padding: 7px 16px;
+  background-color: #7e22ce;
+  color: #ffffff;
+  border: 1px solid #9333ea;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-buscar-simple:hover {
+  background-color: #6b21a8;
+}
+
+.btn-limpiar-simple {
+  padding: 6px 12px;
+  background-color: #260e3d;
+  color: #fca5a5;
+  border: 1px solid #ef4444;
+  border-radius: 4px;
+  font-size: 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-limpiar-simple:hover {
+  background-color: #b91c1c;
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   3. SECCIÓN DEL DIRECTORIO Y CHIPS DE FILTRO
+   ========================================================================== */
+.seccion-directorio {
+  padding: 24px 15px;
+}
+
+.directorio-header-fila {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.directorio-titulo {
+  font-size: 19px;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.directorio-subtitulo {
+  font-size: 12px;
+  color: #c084fc;
+}
+
+.btn-nuevo-taller-top {
+  display: inline-block;
+  padding: 7px 14px;
+  background-color: #7e22ce;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 4px;
+  border: 1px solid #9333ea;
+}
+
+.btn-nuevo-taller-top:hover {
+  background-color: #6b21a8;
+}
+
+.directorio-filtros-chips {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.chip-label {
+  font-size: 11px;
+  color: #a855f7;
+  font-weight: bold;
+  margin-right: 4px;
+}
+
+.chip-filtro {
+  padding: 4px 10px;
+  background-color: #1e0c33;
+  border: 1px solid #3b1559;
+  border-radius: 3px;
+  font-size: 12px;
+  color: #d8b4fe;
+  text-decoration: none;
+}
+
+.chip-filtro:hover {
+  background-color: #3b1559;
+  color: #ffffff;
+}
+
+.chip-filtro.chip-activo {
+  background-color: #7e22ce;
+  color: #ffffff;
+  border-color: #f59e0b;
+  font-weight: bold;
+}
+
+.alerta-filtro-activo {
+  background-color: #200d33;
+  border: 1px solid #581c87;
+  padding: 8px 14px;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #f3e8ff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.alerta-filtro-activo strong {
+  color: #f59e0b;
+}
+
+.btn-limpiar-filtro {
+  color: #f87171;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 11px;
+}
+
+/* ==========================================================================
+   4. EXPEDIENTE ESCOLAR DE CADA TALLER (TARJETA TIPO DOSSIER)
+   ========================================================================== */
+.lista-expedientes {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.expediente-taller {
+  background-color: #1a0a29;
+  border: 1px solid #3b1559;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.expediente-taller:hover {
+  border-color: #581c87;
+}
+
+/* Cabecera / Folio */
+.expediente-cabecera {
+  background-color: #240d3a;
+  border-bottom: 1px solid #361452;
+  padding: 8px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.expediente-folio-grupo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.rotulo-folio {
+  color: #a855f7;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.codigo-folio {
+  background-color: #3b1559;
+  color: #fef08a;
+  padding: 2px 7px;
+  border-radius: 3px;
+  font-weight: bold;
+  font-size: 11px;
+}
+
+.separador-barra {
+  color: #581c87;
+}
+
+.categoria-rotulo {
+  color: #d8b4fe;
+  font-weight: 500;
+}
+
+.expediente-creditos {
+  font-size: 12px;
+  color: #e9d5ff;
+}
+
+.expediente-creditos strong {
+  color: #f59e0b;
+}
+
+/* Cuerpo de la ficha */
+.expediente-cuerpo {
+  padding: 16px 18px;
+}
+
+.expediente-titulo {
+  font-size: 16px;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 6px;
+}
+
+.expediente-descripcion {
+  font-size: 13px;
+  color: #d8b4fe;
+  line-height: 1.45;
+  margin-bottom: 12px;
+}
+
+/* Cuadrícula de datos escolares */
+.expediente-datos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 8px;
+  background-color: #12061f;
+  border: 1px solid #2f104d;
+  border-radius: 4px;
+  padding: 10px 14px;
+}
+
+.dato-bloque {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.dato-etiqueta {
+  font-size: 10px;
+  text-transform: uppercase;
+  color: #a855f7;
+  font-weight: bold;
+}
+
+.dato-texto {
+  font-size: 12px;
+  color: #f3e8ff;
+}
+
+.dato-texto strong {
+  color: #c084fc;
+}
+
+.status-disponible {
+  color: #34d399;
+  font-size: 11px;
+  font-weight: bold;
+  margin-left: 4px;
+}
+
+.status-lleno {
+  color: #f87171;
+  font-size: 11px;
+  font-weight: bold;
+  margin-left: 4px;
+}
+
+/* Pie de acciones del expediente */
+.expediente-pie {
+  background-color: #170826;
+  border-top: 1px solid #2f104d;
+  padding: 8px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.expediente-nota-cultura {
+  font-size: 11px;
+  color: #f59e0b;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.expediente-acciones-grupo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-inscribir-expediente {
+  display: inline-block;
+  padding: 5px 12px;
+  background-color: #7e22ce;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 3px;
+  border: 1px solid #9333ea;
+}
+
+.btn-inscribir-expediente:hover {
+  background-color: #6b21a8;
+}
+
+.btn-editar-expediente {
+  display: inline-block;
+  padding: 4px 9px;
+  background: transparent;
+  border: 1px solid #3b82f6;
+  color: #93c5fd;
+  text-decoration: none;
+  font-size: 11px;
+  border-radius: 3px;
+}
+
+.btn-editar-expediente:hover {
+  background-color: #1d4ed8;
+  color: #ffffff;
+}
+
+.btn-eliminar-expediente {
+  display: inline-block;
+  padding: 4px 9px;
+  background: transparent;
+  border: 1px solid #ef4444;
+  color: #fca5a5;
+  font-size: 11px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.btn-eliminar-expediente:hover {
+  background-color: #b91c1c;
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   5. FORMULARIOS INSTITUCIONALES (ALTA CURSO, REGISTRO ALUMNO)
+   ========================================================================== */
+.caja-formulario {
+  background-color: #1a0a29;
+  border: 1px solid #3b1559;
+  border-radius: 5px;
+  padding: 22px 26px;
+  max-width: 620px;
+  margin: 20px auto;
+}
+
+.grupo-campo {
+  margin-bottom: 12px;
+}
+
+.grupo-campo label {
+  display: block;
+  font-size: 12px;
+  color: #d8b4fe;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.control-input {
+  width: 100%;
+  padding: 8px 10px;
+  background-color: #12061f;
+  border: 1px solid #4c1d95;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 13px;
+  outline: none;
+}
+
+.control-input:focus {
+  border-color: #f59e0b;
+}
+
+/* ==========================================================================
+   6. TABLA DE PADRÓN DE ALUMNOS INSCRITOS
+   ========================================================================== */
+.tabla-inscripciones {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #1a0a29;
+  border: 1px solid #3b1559;
+  border-radius: 4px;
+  margin-top: 10px;
+  font-size: 12px;
+}
+
+.tabla-inscripciones th {
+  background-color: #240d3a;
+  color: #f59e0b;
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #3b1559;
+  font-weight: bold;
+}
+
+.tabla-inscripciones td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #2a0e42;
+  color: #f3e8ff;
+}
+
+.tabla-inscripciones tr:hover {
+  background-color: #210d33;
+}
+
+/* ==========================================================================
+   7. MENSAJES FLASH, ALERTAS Y SIN RESULTADOS
+   ========================================================================== */
+.alert {
+  padding: 10px 15px;
+  border-radius: 4px;
+  margin-bottom: 14px;
+  font-size: 13px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.alert-success {
+  background-color: #143525;
+  border: 1px solid #22c55e;
+  color: #86efac;
+}
+
+.panel-sin-resultados {
+  background-color: #1a0a29;
+  border: 1px dashed #581c87;
+  border-radius: 5px;
+  padding: 30px 20px;
+  text-align: center;
+  margin: 15px 0;
+}
+
+.sin-res-titulo {
+  font-size: 16px;
+  color: #ffffff;
+  margin-bottom: 6px;
+}
+
+.sin-res-desc {
+  font-size: 13px;
+  color: #d8b4fe;
+  margin-bottom: 14px;
+}
+
+.sin-res-botones {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.btn-accion-secundaria {
+  display: inline-block;
+  padding: 5px 12px;
+  background-color: #260e3d;
+  color: #e9d5ff;
+  border: 1px solid #4c1d95;
+  text-decoration: none;
+  font-size: 12px;
+  border-radius: 3px;
+}
+
+.btn-accion-secundaria:hover {
+  background-color: #3b1559;
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   8. PIE DE PÁGINA ESCOLAR
+   ========================================================================== */
+.pie-portal {
+  background-color: #0b0312;
+  border-top: 1px solid #2a0f40;
+  padding: 22px 0;
+  text-align: center;
+  font-size: 12px;
+  color: #c084fc;
+  margin-top: 30px;
+}

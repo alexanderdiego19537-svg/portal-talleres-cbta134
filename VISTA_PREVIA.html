@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vista Previa Oficial — CBTA #134</title>
+    <link rel="stylesheet" href="public/css/estilos.css">
+</head>
+<body>
+
+    <!-- 1. Cabecera Institucional Oficial (Masthead de 3 niveles) -->
+    <header class="masthead-institucional">
+        <!-- Cintillo superior -->
+        <div class="cintillo-superior">
+            <div class="container cintillo-contenido">
+                <span>DGETAyCM · SUBSECRETARÍA DE EDUCACIÓN MEDIA SUPERIOR</span>
+                <span>SAN FRANCISCO TETLANHOCAN, TLAXCALA</span>
+            </div>
+        </div>
+
+        <!-- Banner Central con Insignia Escolar -->
+        <div class="banner-centro">
+            <div class="container banner-centro-flex">
+                <div class="insignia-escuela">
+                    <span class="insignia-cbta">CBTA</span>
+                    <span class="insignia-numero">134</span>
+                </div>
+                <div class="banner-textos">
+                    <h1 class="titulo-portal">CONTROL ESCOLAR DE TALLERES CULTURALES</h1>
+                    <p class="subtitulo-portal">Convocatoria Tradicional: "La Vida y la Muerte en la Cosmovisión Mexicana" · Ciclo 2026</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Barra de Pestañas de Navegación Centrada -->
+        <nav class="barra-navegacion-tabs">
+            <div class="container nav-tabs-flex">
+                <a href="#" class="nav-tab activa">
+                    <span class="nav-tab-icono">🏛️</span> Directorio de Talleres
+                </a>
+                <a href="#" class="nav-tab">
+                    <span class="nav-tab-icono">➕</span> Registrar Nuevo Taller
+                </a>
+                <a href="#" class="nav-tab">
+                    <span class="nav-tab-icono">✍️</span> Inscribir Estudiante
+                </a>
+                <a href="#" class="nav-tab">
+                    <span class="nav-tab-icono">📋</span> Padrón de Alumnos
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 2. Banner de Bienvenida y Buscador Sencillo (Componente Encabezado) -->
+    <section class="seccion-encabezado-simple">
+        <div class="container">
+            <div class="banner-bienvenida">
+                <div class="etiqueta-cultura-simple">
+                    CBTA #134 · Convocatoria Cultural de Día de Muertos
+                </div>
+                
+                <h2 class="titulo-bienvenida">Talleres Culturales: "La Vida y la Muerte en México"</h2>
+                
+                <p class="desc-bienvenida">
+                    Consulta los talleres disponibles para el ciclo escolar y realiza tu inscripción.
+                </p>
+
+                <!-- Buscador simple por nombre -->
+                <form class="form-busqueda-simple" onsubmit="event.preventDefault();">
+                    <input 
+                        type="text" 
+                        class="input-buscar-simple" 
+                        placeholder="Buscar taller por nombre..."
+                    >
+                    <button type="submit" class="btn-buscar-simple">
+                        Buscar
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Directorio de Talleres (Formato Fichas de Expediente Escolar) -->
+    <section class="container seccion-directorio">
+        <div class="directorio-header-fila">
+            <div>
+                <h2 class="directorio-titulo">Directorio de Talleres Convocados</h2>
+                <p class="directorio-subtitulo">Consulta de materias registradas para la preservación de la tradición en el plantel</p>
+            </div>
+
+            <div>
+                <a href="#" class="btn-nuevo-taller-top">
+                    + Registrar Nuevo Taller
+                </a>
+            </div>
+        </div>
+
+        <!-- Chips de Filtro Rápido por Categoría -->
+        <div class="directorio-filtros-chips">
+            <span class="chip-label">Filtrar por Área:</span>
+            <a href="#" class="chip-filtro chip-activo">Todas las áreas (6)</a>
+            <a href="#" class="chip-filtro">Arte y Tradición</a>
+            <a href="#" class="chip-filtro">Literatura y Memoria</a>
+            <a href="#" class="chip-filtro">Gastronomía Ritual</a>
+            <a href="#" class="chip-filtro">Historia y Cosmovisión</a>
+            <a href="#" class="chip-filtro">Danza y Música</a>
+        </div>
+
+        <!-- Lista de Expedientes de Taller -->
+        <div class="lista-expedientes">
+
+            <!-- Expediente 1 -->
+            <div class="expediente-taller">
+                <div class="expediente-cabecera">
+                    <div class="expediente-folio-grupo">
+                        <span class="rotulo-folio">CLAVE ESCOLAR:</span>
+                        <span class="codigo-folio">ART-101</span>
+                        <span class="separador-barra">|</span>
+                        <span class="categoria-rotulo">Arte y Tradición</span>
+                    </div>
+                    <div class="expediente-creditos">
+                        Valor Curricular: <strong>4 Créditos</strong>
+                    </div>
+                </div>
+
+                <div class="expediente-cuerpo">
+                    <h3 class="expediente-titulo">Elaboración de Ofrendas y Calaveras de Azúcar Tradicionales</h3>
+                    <p class="expediente-descripcion">
+                        Taller práctico enfocado en los elementos del altar tradicional mexicano: significado del agua, 
+                        sal, copal y las calaveras dulces como recuerdo y celebración festiva de la vida y la muerte.
+                    </p>
+
+                    <div class="expediente-datos-grid">
+                        <div class="dato-bloque">
+                            <span class="dato-etiqueta">Catedrático a cargo:</span>
+                            <span class="dato-texto">Prof. Mateo Tlaxcala</span>
+                        </div>
+                        <div class="dato-bloque">
+                            <span class="dato-etiqueta">Cupo total autorizado:</span>
+                            <span class="dato-texto">25 lugares</span>
+                        </div>
+                        <div class="dato-bloque">
+                            <span class="dato-etiqueta">Matrícula vigente:</span>
+                            <span class="dato-texto">
+                                <strong>7 alumnos inscritos</strong>
+                                <span class="status-disponible">(18 vacantes disponibles)</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="expediente-pie">
+                    <div class="expediente-nota-cultura">
+                        <span>🏵️</span> Convocatoria Cultural · La Vida y la Muerte en México
+                    </div>
+                    <div class="expediente-acciones-grupo">
+                        <a href="#" class="btn-inscribir-expediente">+ Inscribir Alumno</a>
+                        <a href="#" class="btn-editar-expediente">Editar</a>
+                        <button type="button" class="btn-eliminar-expediente">Eliminar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Expediente 2 -->
+            <div class="expediente-taller">
+                <div class="expediente-cabecera">
+                    <div class="expediente-folio-grupo">
+                        <span class="rotulo-folio">CLAVE ESCOLAR:</span>
+                        <span class="codigo-folio">LIT-201</span>
+                        <span class="separador-barra">|</span>
+                        <span class="categoria-rotulo">Literatura y Memoria</span>
+                    </div>
+                    <div class="expediente-creditos">
+                        Valor Curricular: <strong>3 Créditos</strong>
+                    </div>
+                </div>
+
+                <div class="expediente-cuerpo">
+                    <h3 class="expediente-titulo">Redacción de Calaveritas Literarias y Poesía de Mictlán</h3>
+                    <p class="expediente-descripcion">
+                        Composición poética en rima consonante, sátira festiva y elegía dedicada a la muerte juguetona, 
+                        fomentando el ingenio lingüístico y la sátira sana de la muerte en la vida cotidiana.
+                    </p>
+
+                    <div class="expediente-datos-grid">
+                        <div class="dato-bloque">
+                            <span class="dato-etiqueta">Catedrático a cargo:</span>
+                            <span class="dato-texto">Mtra. Xóchitl Cuamatzi</span>
+                        </div>
+                        <div class="dato-bloque">
+                            <span class="dato-etiqueta">Cupo total autorizado:</span>
+                            <span class="dato-texto">30 lugares</span>
+                        </div>
+                        <div class="dato-bloque">
+                            <span class="dato-etiqueta">Matrícula vigente:</span>
+                            <span class="dato-texto">
+                                <strong>12 alumnos inscritos</strong>
+                                <span class="status-disponible">(18 vacantes disponibles)</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="expediente-pie">
+                    <div class="expediente-nota-cultura">
+                        <span>🏵️</span> Convocatoria Cultural · La Vida y la Muerte en México
+                    </div>
+                    <div class="expediente-acciones-grupo">
+                        <a href="#" class="btn-inscribir-expediente">+ Inscribir Alumno</a>
+                        <a href="#" class="btn-editar-expediente">Editar</a>
+                        <button type="button" class="btn-eliminar-expediente">Eliminar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Expediente 3 -->
+            <div class="expediente-taller">
+                <div class="expediente-cabecera">
+                    <div class="expediente-folio-grupo">
+                        <span class="rotulo-folio">CLAVE ESCOLAR:</span>
+                        <span class="codigo-folio">GAS-301</span>
+                        <span class="separador-barra">|</span>
+                        <span class="categoria-rotulo">Gastronomía Ritual</span>
+                    </div>
+                    <div class="expediente-creditos">
+                        Valor Curricular: <strong>4 Créditos</strong>
+                    </div>
+                </div>
+
+                <div class="expediente-cuerpo">
+                    <h3 class="expediente-titulo">Elaboración Artesanal de Pan de Muerto y Mole de Fiesta</h3>
+                    <p class="expediente-descripcion">
+                        Taller culinario sobre los aromas sagrados: azahar, anís y chocolate, símbolos que guían el regreso 
+                        espiritual de los fieles difuntos a la mesa familiar en la memoria de Tlaxcala.
+                    </p>
+
+                    <div class="expediente-datos-grid">
+                        <div class="dato-bloque">
+                            <span class="dato-etiqueta">Catedrático a cargo:</span>
+                            <span class="dato-texto">Chef Emiliano Rugerio</span>
+                        </div>
+                        <div class="dato-bloque">
+                            <span class="dato-etiqueta">Cupo total autorizado:</span>
+                            <span class="dato-texto">20 lugares</span>
+                        </div>
+                        <div class="dato-bloque">
+                            <span class="dato-etiqueta">Matrícula vigente:</span>
+                            <span class="dato-texto">
+                                <strong>20 alumnos inscritos</strong>
+                                <span class="status-lleno">(Cupo completo)</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="expediente-pie">
+                    <div class="expediente-nota-cultura">
+                        <span>🏵️</span> Convocatoria Cultural · La Vida y la Muerte en México
+                    </div>
+                    <div class="expediente-acciones-grupo">
+                        <a href="#" class="btn-inscribir-expediente">+ Inscribir Alumno</a>
+                        <a href="#" class="btn-editar-expediente">Editar</a>
+                        <button type="button" class="btn-eliminar-expediente">Eliminar</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 4. Pie de Página Institucional -->
+    <footer class="pie-portal">
+        <div class="container">
+            <p><strong>Centro de Bachillerato Tecnológico Agropecuario No. 134</strong></p>
+            <p style="margin: 4px 0; color: #d8b4fe;">Proyecto Final de Laravel y MySQL · Módulo de Aplicaciones Web</p>
+            <p style="color: #a855f7;">Eje Cultural: El Ciclo de la Vida y la Muerte en la Identidad Mexicana · Tetlanhocan, Tlaxcala</p>
+        </div>
+    </footer>
+
+</body>
+</html>
